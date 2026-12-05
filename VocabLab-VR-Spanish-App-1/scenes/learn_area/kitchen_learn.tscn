@@ -1,0 +1,697 @@
+[gd_scene format=4 uid="uid://4d3kqfc73gxm"]
+
+[ext_resource type="PackedScene" uid="uid://dnqhu0d47ltdw" path="res://scenes/zone_base.tscn" id="1_i55lj"]
+[ext_resource type="PackedScene" uid="uid://cmpfx8obapc1r" path="res://scenes/teleport_area.tscn" id="2_38s4e"]
+[ext_resource type="PackedScene" uid="uid://cf2ijkr5ne4lt" path="res://assets/KayKit_Restaurant_Bits_1.0_FREE/Assets/fbx/kitchencabinet.fbx" id="10_1obpw"]
+[ext_resource type="PackedScene" uid="uid://bp4jjsu65f3wa" path="res://assets/KayKit_Restaurant_Bits_1.0_FREE/Assets/fbx/kitchencounter_sink_backsplash.fbx" id="11_eoy7n"]
+[ext_resource type="PackedScene" uid="uid://cy7qng6118ajy" path="res://assets/KayKit_Restaurant_Bits_1.0_FREE/Assets/fbx/kitchencounter_straight_A_backsplash.fbx" id="12_ug1no"]
+[ext_resource type="PackedScene" uid="uid://dvyw4d6w06y5y" path="res://assets/KayKit_Restaurant_Bits_1.0_FREE/Assets/fbx/kitchencounter_straight_B_backsplash.fbx" id="13_ug1no"]
+[ext_resource type="PackedScene" uid="uid://bw1wtuiygbvex" path="res://assets/KayKit_Restaurant_Bits_1.0_FREE/Assets/fbx/fridge_A_decorated.fbx" id="14_w4ptr"]
+[ext_resource type="PackedScene" uid="uid://boyvoaskkdjmq" path="res://assets/KayKit_Restaurant_Bits_1.0_FREE/Assets/fbx/kitchentable_B.fbx" id="15_2ksy4"]
+[ext_resource type="PackedScene" uid="uid://c8l60rnugru40" path="res://addons/godot-xr-tools/objects/pickable.tscn" id="16_8utx5"]
+[ext_resource type="Script" uid="uid://fw67l6rqmo5h" path="res://scenes/scripts/learn_item.gd" id="16_mkssq"]
+[ext_resource type="PackedScene" uid="uid://b7w2qtvql08ba" path="res://assets/KayKit_Restaurant_Bits_1.0_FREE/Assets/fbx/kitchentable_B_large.fbx" id="16_ohn8x"]
+[ext_resource type="Script" uid="uid://dmwly7t0v63xo" path="res://scenes/scripts/room_manager.gd" id="16_xcbso"]
+[ext_resource type="PackedScene" uid="uid://bo78x6484t6yj" path="res://assets/KayKit_Restaurant_Bits_1.0_FREE/Assets/fbx/table_round_A.fbx" id="17_7llx7"]
+[ext_resource type="AudioStream" uid="uid://c4k5lp3ojpsjk" path="res://audio/Pop.mp3" id="17_77nod"]
+[ext_resource type="PackedScene" uid="uid://bnen6h5fwspyu" path="res://assets/KayKit_Restaurant_Bits_1.0_FREE/Assets/fbx/chair_stool.fbx" id="18_bxnr2"]
+[ext_resource type="PackedScene" uid="uid://cdhu5mc6sjvpm" path="res://assets/KayKit_Restaurant_Bits_1.0_FREE/Assets/fbx/bowl.fbx" id="19_pdf8s"]
+[ext_resource type="PackedScene" uid="uid://dl7vq67mty82t" path="res://assets/KayKit_Restaurant_Bits_1.0_FREE/Assets/fbx/lid_A.fbx" id="20_38s4e"]
+[ext_resource type="PackedScene" uid="uid://bwutgghehanvg" path="res://assets/KayKit_Restaurant_Bits_1.0_FREE/Assets/fbx/cuttingboard.fbx" id="21_mxbrk"]
+[ext_resource type="PackedScene" uid="uid://ba0uinjwud8t2" path="res://assets/KayKit_Restaurant_Bits_1.0_FREE/Assets/fbx/dishrack_plates.fbx" id="22_rah87"]
+[ext_resource type="PackedScene" uid="uid://b66t7khmm1yoq" path="res://assets/KayKit_Restaurant_Bits_1.0_FREE/Assets/fbx/kitchencabinet_half.fbx" id="24_ilcgx"]
+[ext_resource type="PackedScene" uid="uid://bds75h20b4gbd" path="res://assets/KayKit_Restaurant_Bits_1.0_FREE/Assets/fbx/pan_B.fbx" id="24_unexx"]
+[ext_resource type="PackedScene" uid="uid://d1hl7bs4iuvr8" path="res://assets/KayKit_Restaurant_Bits_1.0_FREE/Assets/fbx/pot_B.fbx" id="25_8utx5"]
+[ext_resource type="PackedScene" uid="uid://8qyehb3lh2gk" path="res://assets/KayKit_Restaurant_Bits_1.0_FREE/Assets/fbx/papertowel.fbx" id="25_epw0d"]
+[ext_resource type="PackedScene" uid="uid://bk3yikcwgu6kh" path="res://assets/KayKit_Restaurant_Bits_1.0_FREE/Assets/fbx/knife.fbx" id="25_unexx"]
+[ext_resource type="PackedScene" uid="uid://tgsu80xp2uim" path="res://assets/KayKit_Restaurant_Bits_1.0_FREE/Assets/fbx/extractorhood.fbx" id="26_8utx5"]
+[ext_resource type="PackedScene" uid="uid://0frr5gu2ovnw" path="res://assets/KayKit_Restaurant_Bits_1.0_FREE/Assets/fbx/plate.fbx" id="26_svth4"]
+[ext_resource type="PackedScene" uid="uid://crpyt38vdchqm" path="res://assets/KayKit_Restaurant_Bits_1.0_FREE/Assets/fbx/stove_multi.fbx" id="27_xcbso"]
+[ext_resource type="PackedScene" uid="uid://d3mrvrxgkuj2" path="res://assets/KayKit_Restaurant_Bits_1.0_FREE/Assets/fbx/jar_A_large.fbx" id="29_ilcgx"]
+[ext_resource type="PackedScene" uid="uid://clmp1ixc85p3l" path="res://assets/Furniture_FREE_-_Low_Poly_3D_Models_Pack/fbx/coffee_machine_001.fbx" id="29_svth4"]
+[ext_resource type="PackedScene" uid="uid://dvrkt6hs2xqx" path="res://assets/Furniture_FREE_-_Low_Poly_3D_Models_Pack/fbx/drink_001.fbx" id="30_ovl6l"]
+[ext_resource type="PackedScene" uid="uid://bvafxlronri4a" path="res://assets/Furniture_FREE_-_Low_Poly_3D_Models_Pack/fbx/ketchup_001.fbx" id="31_b6uep"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_pdf8s"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_qtoah"]
+sky_material = SubResource("ProceduralSkyMaterial_pdf8s")
+
+[sub_resource type="Environment" id="Environment_55o7t"]
+background_mode = 2
+sky = SubResource("Sky_qtoah")
+tonemap_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dynfe"]
+albedo_texture_force_srgb = true
+uv1_scale = Vector3(0.1, 0.1, 0.1)
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_mxbrk"]
+lightmap_size_hint = Vector2i(682, 722)
+_surfaces = [{
+"aabb": AABB(-6, -2.5, -6, 12, 5, 12),
+"attribute_data": PackedByteArray("AACAPwAAAD/QPz8/6fg5P6uqKj8AAAA/ZZLJPun4OT8AAIA/AAAAANA/Pz+wyF0/AAAAAAAAgD+MMcY8MDUtP6uqqj4AAAA/VFDBPvcEUT+rqqo+AACAP1RQwT4wNS0/q6oqPwAAgD8MMEA6kmKtPquqKj8AAAA/DDBAOuAkLD8AAIA/AAAAP1NNtT7gJCw/AAAAAAAAAD+MMcY89wRRP6uqKj8AAIA/DDBAOvNBqz6rqqo+AACAPwwwQDpIijU6q6oqPwAAAD9TTbU+80GrPgAAAAAAAAA/d901P5noOD8AAAAAAAAAAPLGWz+Z6Dg/q6qqPgAAAADyxls/BOrGPgAAgD8AAIA/U021PpJirT6rqio/AAAAP5JGWj8oryE9q6qqPgAAAD+SRlo/Ex2/PquqKj8AAAAAF100PyivIT2rqqo+AAAAP3fdNT8E6sY+q6oqPwAAAABlksk+sMhdP6uqqj4AAAA/U021PkiKNTqrqqo+AAAAABddND8THb8+AACAPwAAAD8RQkg//9hePwAAgD8AAAAAEUJIP53Sfz+rqio/AAAAP2aY4T7/2F4/AAAAAAAAgD/JJBM9RhVSP6uqqj4AAIA/VFDBPkYVUj+rqqo+AAAAP1RQwT7kDnM/q6oqPwAAgD/jjbc+5A6zPgAAgD8AAAA/zzwzP+AkLD+rqio/AAAAP888Mz/kDrM+AAAAAAAAAD/JJBM95A5zP6uqKj8AAIA/4423PhwYrj6rqio/AAAAP888Mz8cGK4+q6qqPgAAgD/jjbc+CdSNPAAAAAAAAAA/2mZbPy2Z6Dyrqqo+AAAAAJRPfj9vxLM+AAAAAAAAAACUT34/LZnoPAAAgD8AAIA/4423PuAkLD+rqio/AAAAP/TPfz8E6gY/q6oqPwAAAAA651w/BOoGP6uqqj4AAAA/9M9/P3KHWT+rqqo+AAAAP9pmWz9vxLM+q6oqPwAAAABmmOE+ndJ/P6uqqj4AAAA/zzwzPwnUjTyrqqo+AAAAADrnXD9yh1k/"),
+"format": 34359742519,
+"index_count": 72,
+"index_data": PackedByteArray("AAABAAIAAwAEAAUABgAHAAgAAwAJAAQACgALAAwADQAOAA8ABgAIABAAEQASABMADQAPABQAAgABABUADAALABYAEgAXABMAGAAZABoAGwAcAB0AHgAfACAAGwAdACEAIgAjACQAJQAmACcAHgAoAB8AKQAqACsAJQAsACYAGQAtABoAIwAuACQAKwAqAC8A"),
+"material": SubResource("StandardMaterial3D_dynfe"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 48,
+"vertex_data": PackedByteArray("AADAwAAAIMAAAMDAAADAQAAAIMAAAMDAAADAwAAAIEAAAMDAAADAwAAAIMAAAMDAAADAwAAAIEAAAMBAAADAwAAAIMAAAMBAAADAwAAAIMAAAMDAAADAwAAAIMAAAMBAAADAQAAAIMAAAMBAAADAwAAAIEAAAMDAAADAwAAAIEAAAMDAAADAQAAAIEAAAMDAAADAwAAAIEAAAMBAAADAwAAAIMAAAMBAAADAwAAAIEAAAMBAAADAQAAAIEAAAMBAAADAQAAAIMAAAMDAAADAQAAAIMAAAMDAAADAQAAAIMAAAMBAAADAQAAAIEAAAMDAAADAQAAAIMAAAMBAAADAQAAAIEAAAMDAAADAQAAAIEAAAMBAAADAQAAAIEAAAMBAAAC4wAAAEMAAALjAAAC4wAAAEEAAALjAAAC4QAAAEMAAALjAAAC4wAAAEMAAALjAAAC4wAAAEMAAALhAAAC4wAAAEEAAALhAAAC4wAAAEMAAALjAAAC4QAAAEMAAALhAAAC4wAAAEMAAALhAAAC4wAAAEEAAALjAAAC4wAAAEEAAALjAAAC4wAAAEEAAALhAAAC4QAAAEEAAALjAAAC4wAAAEMAAALhAAAC4QAAAEEAAALhAAAC4wAAAEEAAALhAAAC4QAAAEMAAALjAAAC4QAAAEMAAALjAAAC4QAAAEEAAALjAAAC4QAAAEMAAALhAAAC4QAAAEMAAALhAAAC4QAAAEEAAALjAAAC4QAAAEEAAALhAAAC4QAAAEEAAALhA/////wAA/7//////AAD/v/////8AAP+/AAAAgP9//78AAACA/3//vwAAAID/f/+/AIAAAP///78AgAAA////vwCAAAD///+/AAAAgP9//78AgP//AAD/vwCA//8AAP+/AID//wAA/7//f/9/////v/9//3////+//3//f////78AgAAA////v///AID///////8AgP///////wCA//////9//3////+//////wAA/78AgP//AAD/v///AID//////3//fwAA/z//f/9/AAD/P/9//38AAP8///8AgP9//z///wCA/3//P///AID/f/8/AID//////z8AgP//////PwCA//////8///8AgP9//z8AgAAAAAD/PwCAAAAAAP8/AIAAAAAA/z//////////P/////////8//////////z8AgP//////PwAAAID//wAAAAAAgP//AAAAAACA//8AAP////////8//3//fwAA/z8AgAAAAAD/PwAAAID//wAA")
+}]
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_rah87"]
+data = PackedVector3Array(-6, -2.5, -6, 6, -2.5, -6, -6, 2.5, -6, -6, -2.5, -6, -6, 2.5, 6, -6, -2.5, 6, -6, -2.5, -6, -6, -2.5, 6, 6, -2.5, 6, -6, -2.5, -6, -6, 2.5, -6, -6, 2.5, 6, -6, 2.5, -6, 6, 2.5, -6, -6, 2.5, 6, -6, -2.5, 6, -6, 2.5, 6, 6, 2.5, 6, -6, -2.5, -6, 6, -2.5, 6, 6, -2.5, -6, 6, -2.5, -6, 6, -2.5, 6, 6, 2.5, -6, -6, -2.5, 6, 6, 2.5, 6, 6, -2.5, 6, -6, 2.5, -6, 6, -2.5, -6, 6, 2.5, -6, -6, 2.5, 6, 6, 2.5, -6, 6, 2.5, 6, 6, -2.5, 6, 6, 2.5, 6, 6, 2.5, -6, -5.75, -2.25, -5.75, -5.75, 2.25, -5.75, 5.75, -2.25, -5.75, -5.75, -2.25, -5.75, -5.75, -2.25, 5.75, -5.75, 2.25, 5.75, -5.75, -2.25, -5.75, 5.75, -2.25, 5.75, -5.75, -2.25, 5.75, -5.75, -2.25, -5.75, -5.75, 2.25, 5.75, -5.75, 2.25, -5.75, -5.75, 2.25, -5.75, -5.75, 2.25, 5.75, 5.75, 2.25, -5.75, -5.75, -2.25, 5.75, 5.75, 2.25, 5.75, -5.75, 2.25, 5.75, -5.75, -2.25, -5.75, 5.75, -2.25, -5.75, 5.75, -2.25, 5.75, 5.75, -2.25, -5.75, 5.75, 2.25, -5.75, 5.75, -2.25, 5.75, -5.75, -2.25, 5.75, 5.75, -2.25, 5.75, 5.75, 2.25, 5.75, -5.75, 2.25, -5.75, 5.75, 2.25, -5.75, 5.75, -2.25, -5.75, -5.75, 2.25, 5.75, 5.75, 2.25, 5.75, 5.75, 2.25, -5.75, 5.75, -2.25, 5.75, 5.75, 2.25, -5.75, 5.75, 2.25, 5.75)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tbiir"]
+size = Vector3(8.005, 1, 1.822)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_q48sp"]
+size = Vector3(1.9986839, 0.8936055, 6.998659)
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_4ojfb"]
+height = 0.2010498
+radius = 1.4863281
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_1jvlq"]
+height = 0.4977417
+radius = 0.3803711
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_77nod"]
+size = Vector3(2.0098267, 2.499504, 2.0106888)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ilcgx"]
+size = Vector3(2.0122075, 1.6434326, 2.1888409)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xcbso"]
+size = Vector3(1.2103882, 1.0287819, 1.1923828)
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_xcbso"]
+height = 0.10119629
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lg2gp"]
+size = Vector3(1.5010986, 0.14736938, 1)
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_lg2gp"]
+height = 0.9012146
+radius = 0.24707031
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_hxe04"]
+height = 0.2874756
+radius = 0.46484375
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_6klfm"]
+height = 0.20153809
+radius = 0.50439453
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_8a40l"]
+height = 0.2522583
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_tyw4g"]
+height = 0.5032959
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_fenkw"]
+height = 0.7482605
+radius = 0.24560547
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hxe04"]
+size = Vector3(0.24414063, 0.08975792, 1.1272583)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5swur"]
+size = Vector3(0.45540428, 0.67926407, 0.6696167)
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_mdtl7"]
+height = 0.44786072
+radius = 0.084472656
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_xspgj"]
+height = 0.40853882
+radius = 0.06542969
+
+[node name="KitchenLearn" unique_id=713354343 instance=ExtResource("1_i55lj")]
+
+[node name="XROrigin3D" parent="." index="0"]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, 0)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." index="1" unique_id=642126575]
+environment = SubResource("Environment_55o7t")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." index="2" unique_id=300890596]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
+[node name="Interior" type="Node3D" parent="." index="3" unique_id=1914167278]
+
+[node name="Kitchen" type="StaticBody3D" parent="Interior" index="0" unique_id=779352522]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.25, 0)
+
+[node name="KitchenMesh" type="MeshInstance3D" parent="Interior/Kitchen" index="0" unique_id=2043794508]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.003952265, 0, 0.0051785707)
+mesh = SubResource("ArrayMesh_mxbrk")
+
+[node name="KitchenCollision" type="CollisionShape3D" parent="Interior/Kitchen" index="1" unique_id=155967650]
+shape = SubResource("ConcavePolygonShape3D_rah87")
+
+[node name="CeilingLight" type="OmniLight3D" parent="Interior" index="1" unique_id=812753859]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.2901597, 0)
+shadow_enabled = true
+omni_range = 6.5
+
+[node name="TeleportArea" parent="Interior" index="2" unique_id=209359302 instance=ExtResource("2_38s4e")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.1277323, 4.7683716e-07, 5.125559)
+collision_mask = 524289
+target_scene = "uid://dptqarjxqbrhv"
+
+[node name="Label3D" type="Label3D" parent="Interior/TeleportArea" index="3" unique_id=137811339]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.7, 0)
+billboard = 1
+text = "Kelas"
+font_size = 64
+
+[node name="Guide" type="Label3D" parent="Interior" index="3" unique_id=254698261]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 5.7, 2.5, 0)
+text = "Arahkan tanganmu ke objek yang ingin dipelajari, lalu tekan tombol Grip (genggam).
+Objek akan otomatis berpindah ke tanganmu dan nama objek tersebut 
+dalam Bahasa Spanyol akan muncul di atasnya.
+-
+Ada 13 Objek di level ini.
+-
+Pelajari objek sebanyak yang kamu butuhkan.
+Jika sudah merasa cukup dan siap, silakan masuk ke portal di sudut ruangan untuk melanjutkan."
+
+[node name="Furnitures" type="Node3D" parent="." index="4" unique_id=208764180]
+
+[node name="kitchencabinet" parent="Furnitures" index="0" unique_id=1172182484 instance=ExtResource("10_1obpw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.7, 0.5, -5.75)
+
+[node name="kitchencabinet2" parent="Furnitures" index="1" unique_id=476736108 instance=ExtResource("10_1obpw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6991335, 0.5, -5.75)
+
+[node name="KitchenCounter" type="Node3D" parent="Furnitures" index="2" unique_id=717797633]
+
+[node name="KitchenCounterCollision" type="StaticBody3D" parent="Furnitures/KitchenCounter" index="0" unique_id=2099983413]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5048404, -4.6733828)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Furnitures/KitchenCounter/KitchenCounterCollision" index="0" unique_id=184016672]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.6977386, -0.001953125, 0.065709114)
+shape = SubResource("BoxShape3D_tbiir")
+
+[node name="kitchencounter_sink_backsplash" parent="Furnitures/KitchenCounter" index="1" unique_id=83512040 instance=ExtResource("11_eoy7n")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.7, 0, -4.7)
+
+[node name="kitchencounter_straight_A_backsplash" parent="Furnitures/KitchenCounter" index="2" unique_id=292665657 instance=ExtResource("12_ug1no")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7, 0, -4.7)
+
+[node name="kitchencounter_straight_B_backsplash" parent="Furnitures/KitchenCounter" index="3" unique_id=900096853 instance=ExtResource("13_ug1no")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7, 0, -4.7)
+
+[node name="kitchencounter_straight_B_backsplash2" parent="Furnitures/KitchenCounter" index="4" unique_id=1095481525 instance=ExtResource("13_ug1no")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.3, 0, -4.7)
+
+[node name="KitchenTables" type="Node3D" parent="Furnitures" index="3" unique_id=354138470]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.7030196, 0, -1.0143993)
+
+[node name="kitchentable_B" parent="Furnitures/KitchenTables" index="0" unique_id=1186548817 instance=ExtResource("15_2ksy4")]
+
+[node name="kitchentable_B2" parent="Furnitures/KitchenTables" index="1" unique_id=1878641616 instance=ExtResource("15_2ksy4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, 0)
+
+[node name="kitchentable_B_large" parent="Furnitures/KitchenTables" index="2" unique_id=341719505 instance=ExtResource("16_ohn8x")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, 0, -2.3841858e-07)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Furnitures/KitchenTables" index="3" unique_id=1652671779]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -1.35, 1, -0.05100012)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Furnitures/KitchenTables/StaticBody3D" index="0" unique_id=740725961]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.051195145, -0.44656384, 1.1497431)
+shape = SubResource("BoxShape3D_q48sp")
+
+[node name="table_round_A" parent="Furnitures" index="4" unique_id=1816757201 instance=ExtResource("17_7llx7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.10692835, 0, 3.7591357)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Furnitures/table_round_A" index="1" unique_id=1680029116]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Furnitures/table_round_A/StaticBody3D" index="0" unique_id=953525168]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8994751, 0)
+shape = SubResource("CylinderShape3D_4ojfb")
+
+[node name="chair_stool" parent="Furnitures" index="5" unique_id=28734648 instance=ExtResource("18_bxnr2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9432867, 0, 3.709125)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Furnitures/chair_stool" index="1" unique_id=1085083035]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Furnitures/chair_stool/StaticBody3D" index="0" unique_id=1253491314]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25357056, 0)
+shape = SubResource("CylinderShape3D_1jvlq")
+
+[node name="kitchencabinet_half" parent="Furnitures" index="6" unique_id=886746374 instance=ExtResource("24_ilcgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7, 0.5, -5.75)
+
+[node name="fridge_A_decorated" parent="Furnitures" index="7" unique_id=447442371 instance=ExtResource("14_w4ptr")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4.6592355, 0, -1.6044894)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Furnitures/fridge_A_decorated" index="1" unique_id=1570474256]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Furnitures/fridge_A_decorated/StaticBody3D" index="0" unique_id=1773717906]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0039367676, 1.2551003, 0.002040863)
+shape = SubResource("BoxShape3D_77nod")
+
+[node name="stove_multi" parent="Furnitures" index="8" unique_id=815786853 instance=ExtResource("27_xcbso")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4.708, 0, 0.598914)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Furnitures/stove_multi" index="1" unique_id=2019469240]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Furnitures/stove_multi/StaticBody3D" index="0" unique_id=1238201935]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00058197975, 0.3217163, 0.09065151)
+shape = SubResource("BoxShape3D_ilcgx")
+
+[node name="extractorhood" parent="Furnitures" index="9" unique_id=1608500274 instance=ExtResource("26_8utx5")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -5.6932755, 1.0460948, 0.59863985)
+
+[node name="RoomManager" type="Node3D" parent="." index="5" unique_id=746117178 node_paths=PackedStringArray("spawn_points_container", "objects_container")]
+script = ExtResource("16_xcbso")
+spawn_points_container = NodePath("SpawnPoints")
+objects_container = NodePath("Objects")
+
+[node name="SpawnPoints" type="Node3D" parent="RoomManager" index="0" unique_id=216900286]
+
+[node name="Marker3D" type="Marker3D" parent="RoomManager/SpawnPoints" index="0" unique_id=1630121675]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.047471, 1.0329815, -4.417437)
+
+[node name="Marker3D2" type="Marker3D" parent="RoomManager/SpawnPoints" index="1" unique_id=1941320392]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.2525635, 1.0329819, -4.6193376)
+
+[node name="Marker3D3" type="Marker3D" parent="RoomManager/SpawnPoints" index="2" unique_id=1185167205]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.26033175, 1.0329814, -4.611438)
+
+[node name="Marker3D4" type="Marker3D" parent="RoomManager/SpawnPoints" index="3" unique_id=2074855116]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7472098, 1.0329815, -4.5731997)
+
+[node name="Marker3D5" type="Marker3D" parent="RoomManager/SpawnPoints" index="4" unique_id=301980968]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.7495623, 1.030333, -1.243283)
+
+[node name="Marker3D6" type="Marker3D" parent="RoomManager/SpawnPoints" index="5" unique_id=450208236]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.567761, 1.0303332, -0.08293831)
+
+[node name="Marker3D7" type="Marker3D" parent="RoomManager/SpawnPoints" index="6" unique_id=51583337]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 4.5792155, 1.030333, 1.5425646)
+
+[node name="Marker3D8" type="Marker3D" parent="RoomManager/SpawnPoints" index="7" unique_id=645497021]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.7615776, 1.030333, 3.6432176)
+
+[node name="Marker3D9" type="Marker3D" parent="RoomManager/SpawnPoints" index="8" unique_id=108775160]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8483226, 1.03, 3.77)
+
+[node name="Marker3D10" type="Marker3D" parent="RoomManager/SpawnPoints" index="9" unique_id=903870131]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.082876, 1.03, 3.77)
+
+[node name="Marker3D11" type="Marker3D" parent="RoomManager/SpawnPoints" index="10" unique_id=80175007]
+transform = Transform3D(-0.99871933, 0, 0.0505929, 0, 1, 0, -0.0505929, 0, -0.99871933, -0.09850106, 1.0338538, 2.7081118)
+
+[node name="Marker3D12" type="Marker3D" parent="RoomManager/SpawnPoints" index="11" unique_id=736972908]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.13245726, 1.0300941, 4.7517266)
+
+[node name="Marker3D13" type="Marker3D" parent="RoomManager/SpawnPoints" index="12" unique_id=1672703069]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.2974825, 1.030333, 2.5480247)
+
+[node name="Objects" type="Node3D" parent="RoomManager" index="1" unique_id=476489314]
+
+[node name="Escurridor" type="Node3D" parent="RoomManager/Objects" index="0" unique_id=1536910365]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.047, 1.033, -4.417)
+script = ExtResource("16_mkssq")
+sound_pickup = ExtResource("17_77nod")
+
+[node name="PickableObject" parent="RoomManager/Objects/Escurridor" index="0" unique_id=478338147 instance=ExtResource("16_8utx5")]
+
+[node name="dishrack_plates" parent="RoomManager/Objects/Escurridor/PickableObject" index="1" unique_id=429807006 instance=ExtResource("22_rah87")]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0, 0.01775837, -0.41480684)
+
+[node name="Label3D" type="Label3D" parent="RoomManager/Objects/Escurridor/PickableObject" index="2" unique_id=1270316249]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.001831, -0.41480684)
+billboard = 1
+text = "Escurridor"
+font_size = 25
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="RoomManager/Objects/Escurridor/PickableObject" index="3" unique_id=614394740]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, -0.0012512207, 0.3770733, -0.4162717)
+shape = SubResource("BoxShape3D_xcbso")
+
+[node name="HighlightLight" type="OmniLight3D" parent="RoomManager/Objects/Escurridor/PickableObject" index="4" unique_id=1711566875]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02453804, 0)
+light_color = Color(0, 1, 1, 1)
+omni_range = 0.5882474
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="RoomManager/Objects/Escurridor" index="1" unique_id=264056751]
+volume_db = -40.0
+unit_size = 15.0
+
+[node name="Platos" type="Node3D" parent="RoomManager/Objects" index="1" unique_id=1419566276]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.253, 1.033, -4.619)
+script = ExtResource("16_mkssq")
+sound_pickup = ExtResource("17_77nod")
+
+[node name="PickableObject" parent="RoomManager/Objects/Platos" index="0" unique_id=1336282278 instance=ExtResource("16_8utx5")]
+
+[node name="plate" parent="RoomManager/Objects/Platos/PickableObject" index="1" unique_id=615024623 instance=ExtResource("26_svth4")]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0, 0.00932169, -0.13200474)
+
+[node name="Label3D" type="Label3D" parent="RoomManager/Objects/Platos/PickableObject" index="2" unique_id=1788122704]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.36230767, -0.13200474)
+billboard = 1
+text = "Platos"
+font_size = 25
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="RoomManager/Objects/Platos/PickableObject" index="3" unique_id=1629421826]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0, 0.048307776, -0.13200474)
+shape = SubResource("CylinderShape3D_xcbso")
+
+[node name="HighlightLight" type="OmniLight3D" parent="RoomManager/Objects/Platos/PickableObject" index="4" unique_id=1213847832]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02453804, 0)
+light_color = Color(0, 1, 1, 1)
+omni_range = 0.5882474
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="RoomManager/Objects/Platos" index="1" unique_id=367259024]
+volume_db = -40.0
+unit_size = 15.0
+
+[node name="Tabla de cortar" type="Node3D" parent="RoomManager/Objects" index="2" unique_id=770004115]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.26, 1.033, -4.611)
+script = ExtResource("16_mkssq")
+sound_pickup = ExtResource("17_77nod")
+
+[node name="PickableObject" parent="RoomManager/Objects/Tabla de cortar" index="0" unique_id=1596789669 instance=ExtResource("16_8utx5")]
+
+[node name="cuttingboard" parent="RoomManager/Objects/Tabla de cortar/PickableObject" index="1" unique_id=786570815 instance=ExtResource("21_mxbrk")]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0, 0.017949581, -0.24723911)
+
+[node name="Label3D" type="Label3D" parent="RoomManager/Objects/Tabla de cortar/PickableObject" index="2" unique_id=1996877489]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.42691588, -0.24723911)
+billboard = 1
+text = "Tabla de cortar"
+font_size = 25
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="RoomManager/Objects/Tabla de cortar/PickableObject" index="3" unique_id=793472775]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0, 0.070949554, -0.24723911)
+shape = SubResource("BoxShape3D_lg2gp")
+
+[node name="HighlightLight" type="OmniLight3D" parent="RoomManager/Objects/Tabla de cortar/PickableObject" index="4" unique_id=930728729]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02453804, 0)
+light_color = Color(0, 1, 1, 1)
+omni_range = 0.5882474
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="RoomManager/Objects/Tabla de cortar" index="1" unique_id=216174099]
+volume_db = -40.0
+unit_size = 15.0
+
+[node name="Toalla de papel" type="Node3D" parent="RoomManager/Objects" index="3" unique_id=558507570]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.747, 1.033, -4.573)
+script = ExtResource("16_mkssq")
+sound_pickup = ExtResource("17_77nod")
+
+[node name="PickableObject" parent="RoomManager/Objects/Toalla de papel" index="0" unique_id=2014064961 instance=ExtResource("16_8utx5")]
+
+[node name="papertowel" parent="RoomManager/Objects/Toalla de papel/PickableObject" index="1" unique_id=74874783 instance=ExtResource("25_epw0d")]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0, 0.012288451, -0.03979826)
+
+[node name="Label3D" type="Label3D" parent="RoomManager/Objects/Toalla de papel/PickableObject" index="2" unique_id=1862655406]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7733674, -0.03979826)
+billboard = 1
+text = "Toalla de papel"
+font_size = 25
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="RoomManager/Objects/Toalla de papel/PickableObject" index="3" unique_id=1101085717]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0, 0.32820773, -0.03979826)
+shape = SubResource("CylinderShape3D_lg2gp")
+
+[node name="HighlightLight" type="OmniLight3D" parent="RoomManager/Objects/Toalla de papel/PickableObject" index="4" unique_id=471791444]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02453804, 0)
+light_color = Color(0, 1, 1, 1)
+omni_range = 0.5882474
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="RoomManager/Objects/Toalla de papel" index="1" unique_id=834433266]
+volume_db = -40.0
+unit_size = 15.0
+
+[node name="Bol" type="Node3D" parent="RoomManager/Objects" index="4" unique_id=1135565542]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.75, 1.03, -1.243)
+script = ExtResource("16_mkssq")
+sound_pickup = ExtResource("17_77nod")
+
+[node name="PickableObject" parent="RoomManager/Objects/Bol" index="0" unique_id=942234679 instance=ExtResource("16_8utx5")]
+
+[node name="bowl" parent="RoomManager/Objects/Bol/PickableObject" index="1" unique_id=281516182 instance=ExtResource("19_pdf8s")]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, -0.0023374557, 0.009993911, -0.21108246)
+
+[node name="Label3D" type="Label3D" parent="RoomManager/Objects/Bol/PickableObject" index="2" unique_id=1075484512]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0023374557, 0.42382753, -0.21108246)
+billboard = 1
+text = "Bol"
+font_size = 25
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="RoomManager/Objects/Bol/PickableObject" index="3" unique_id=1722193221]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, -0.0023374557, 0.11870861, -0.21108246)
+shape = SubResource("CylinderShape3D_hxe04")
+
+[node name="HighlightLight" type="OmniLight3D" parent="RoomManager/Objects/Bol/PickableObject" index="4" unique_id=952621541]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02453804, 0)
+light_color = Color(0, 1, 1, 1)
+omni_range = 0.5882474
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="RoomManager/Objects/Bol" index="1" unique_id=147060402]
+volume_db = -40.0
+unit_size = 15.0
+
+[node name="Tapa" type="Node3D" parent="RoomManager/Objects" index="5" unique_id=27938751]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.568, 1.03, -0.083)
+script = ExtResource("16_mkssq")
+sound_pickup = ExtResource("17_77nod")
+
+[node name="PickableObject" parent="RoomManager/Objects/Tapa" index="0" unique_id=1855819582 instance=ExtResource("16_8utx5")]
+
+[node name="lid_A" parent="RoomManager/Objects/Tapa/PickableObject" index="1" unique_id=2092252126 instance=ExtResource("20_38s4e")]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0, 0.013654113, -0.276596)
+
+[node name="Label3D" type="Label3D" parent="RoomManager/Objects/Tapa/PickableObject" index="2" unique_id=1289103042]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.37361777, -0.276596)
+billboard = 1
+text = "Tapa"
+font_size = 25
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="RoomManager/Objects/Tapa/PickableObject" index="3" unique_id=1009896597]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0, 0.08250213, -0.276596)
+shape = SubResource("CylinderShape3D_6klfm")
+
+[node name="HighlightLight" type="OmniLight3D" parent="RoomManager/Objects/Tapa/PickableObject" index="4" unique_id=1409013082]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02453804, 0)
+light_color = Color(0, 1, 1, 1)
+omni_range = 0.5882474
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="RoomManager/Objects/Tapa" index="1" unique_id=2011551776]
+volume_db = -40.0
+unit_size = 15.0
+
+[node name="Sartén" type="Node3D" parent="RoomManager/Objects" index="6" unique_id=1114905106]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.579, 1.03, 1.543)
+script = ExtResource("16_mkssq")
+sound_pickup = ExtResource("17_77nod")
+
+[node name="PickableObject" parent="RoomManager/Objects/Sartén" index="0" unique_id=18746911 instance=ExtResource("16_8utx5")]
+
+[node name="pan_B" parent="RoomManager/Objects/Sartén/PickableObject" index="1" unique_id=459475312 instance=ExtResource("24_unexx")]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0, -0.0025340319, -0.33990312)
+
+[node name="Label3D" type="Label3D" parent="RoomManager/Objects/Sartén/PickableObject" index="2" unique_id=1543651761]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3585695, -0.33990312)
+billboard = 1
+text = "Sartén"
+font_size = 25
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="RoomManager/Objects/Sartén/PickableObject" index="3" unique_id=1431524051]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0, 0.08448684, -0.33990312)
+shape = SubResource("CylinderShape3D_8a40l")
+
+[node name="HighlightLight" type="OmniLight3D" parent="RoomManager/Objects/Sartén/PickableObject" index="4" unique_id=1967049037]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02453804, 0)
+light_color = Color(0, 1, 1, 1)
+omni_range = 0.5882474
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="RoomManager/Objects/Sartén" index="1" unique_id=975459428]
+volume_db = -40.0
+unit_size = 15.0
+
+[node name="Olla de cocina" type="Node3D" parent="RoomManager/Objects" index="7" unique_id=1949399811]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.762, 1.03, 3.643)
+script = ExtResource("16_mkssq")
+sound_pickup = ExtResource("17_77nod")
+
+[node name="PickableObject" parent="RoomManager/Objects/Olla de cocina" index="0" unique_id=2059520502 instance=ExtResource("16_8utx5")]
+
+[node name="pot_B" parent="RoomManager/Objects/Olla de cocina/PickableObject" index="1" unique_id=553042783 instance=ExtResource("25_8utx5")]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0, 0.014561057, -0.26303005)
+
+[node name="Label3D" type="Label3D" parent="RoomManager/Objects/Olla de cocina/PickableObject" index="2" unique_id=1207203785]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5555638, -0.26303005)
+billboard = 1
+text = "Olla de cocina"
+font_size = 25
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="RoomManager/Objects/Olla de cocina/PickableObject" index="3" unique_id=1043218501]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0, 0.18590093, -0.26303005)
+shape = SubResource("CylinderShape3D_tyw4g")
+
+[node name="HighlightLight" type="OmniLight3D" parent="RoomManager/Objects/Olla de cocina/PickableObject" index="4" unique_id=1714555695]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02453804, 0)
+light_color = Color(0, 1, 1, 1)
+omni_range = 0.5882474
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="RoomManager/Objects/Olla de cocina" index="1" unique_id=497523707]
+volume_db = -40.0
+unit_size = 15.0
+
+[node name="Frasco" type="Node3D" parent="RoomManager/Objects" index="8" unique_id=1549409927]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8483226, 1.03, 3.77)
+script = ExtResource("16_mkssq")
+sound_pickup = ExtResource("17_77nod")
+
+[node name="PickableObject" parent="RoomManager/Objects/Frasco" index="0" unique_id=1611295788 instance=ExtResource("16_8utx5")]
+
+[node name="jar_A_large" parent="RoomManager/Objects/Frasco/PickableObject" index="1" unique_id=760694188 instance=ExtResource("29_ilcgx")]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0, 0.01602912, -0.051438093)
+
+[node name="Label3D" type="Label3D" parent="RoomManager/Objects/Frasco/PickableObject" index="2" unique_id=1446609497]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.74362373, -0.051438093)
+billboard = 1
+text = "Frasco"
+font_size = 25
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="RoomManager/Objects/Frasco/PickableObject" index="3" unique_id=868015058]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0, 0.27723205, -0.051438093)
+shape = SubResource("CylinderShape3D_fenkw")
+
+[node name="HighlightLight" type="OmniLight3D" parent="RoomManager/Objects/Frasco/PickableObject" index="4" unique_id=286476637]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02453804, 0)
+light_color = Color(0, 1, 1, 1)
+omni_range = 0.5882474
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="RoomManager/Objects/Frasco" index="1" unique_id=244840236]
+volume_db = -40.0
+unit_size = 15.0
+
+[node name="Cuchillo" type="Node3D" parent="RoomManager/Objects" index="9" unique_id=1744758354]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.083, 1.03, 3.77)
+script = ExtResource("16_mkssq")
+sound_pickup = ExtResource("17_77nod")
+
+[node name="PickableObject" parent="RoomManager/Objects/Cuchillo" index="0" unique_id=935514995 instance=ExtResource("16_8utx5")]
+
+[node name="knife" parent="RoomManager/Objects/Cuchillo/PickableObject" index="1" unique_id=1473027323 instance=ExtResource("25_unexx")]
+transform = Transform3D(0.7, 0, 0, 0, -3.059797e-08, 0.7, 0, -0.7, -3.059797e-08, 0, 0.040668726, -0.06424761)
+
+[node name="Label3D" type="Label3D" parent="RoomManager/Objects/Cuchillo/PickableObject" index="2" unique_id=1008364257]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2635677, -0.30426764)
+billboard = 1
+text = "Cuchillo"
+font_size = 25
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="RoomManager/Objects/Cuchillo/PickableObject" index="3" unique_id=1997941890]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, -0.04705435, 0.036841393, -0.31446695)
+shape = SubResource("BoxShape3D_hxe04")
+
+[node name="HighlightLight" type="OmniLight3D" parent="RoomManager/Objects/Cuchillo/PickableObject" index="4" unique_id=396398481]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02453804, 0)
+light_color = Color(0, 1, 1, 1)
+omni_range = 0.5882474
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="RoomManager/Objects/Cuchillo" index="1" unique_id=734900934]
+volume_db = -40.0
+unit_size = 15.0
+
+[node name="Cafetera" type="Node3D" parent="RoomManager/Objects" index="10" unique_id=1568005919]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.099, 1.034, 2.708)
+script = ExtResource("16_mkssq")
+sound_pickup = ExtResource("17_77nod")
+
+[node name="PickableObject" parent="RoomManager/Objects/Cafetera" index="0" unique_id=231556854 instance=ExtResource("16_8utx5")]
+
+[node name="coffee_machine_001" parent="RoomManager/Objects/Cafetera/PickableObject" index="1" unique_id=1487321497 instance=ExtResource("29_svth4")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -0.012658671, 0.017959952, -0.29935026)
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="RoomManager/Objects/Cafetera/PickableObject" index="2" unique_id=290549087]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.017298214, 0.35774076, -0.23455954)
+shape = SubResource("BoxShape3D_5swur")
+
+[node name="Label3D" type="Label3D" parent="RoomManager/Objects/Cafetera/PickableObject" index="3" unique_id=56481924]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00026722252, 0.83400464, -0.29475975)
+billboard = 1
+text = "Cafetera"
+font_size = 25
+
+[node name="HighlightLight" type="OmniLight3D" parent="RoomManager/Objects/Cafetera/PickableObject" index="4" unique_id=1919135308]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02453804, 0)
+light_color = Color(0, 1, 1, 1)
+omni_range = 0.5882474
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="RoomManager/Objects/Cafetera" index="1" unique_id=213046083]
+volume_db = -40.0
+unit_size = 15.0
+
+[node name="Refresco" type="Node3D" parent="RoomManager/Objects" index="11" unique_id=1018344708]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.132, 1.03, 4.752)
+script = ExtResource("16_mkssq")
+sound_pickup = ExtResource("17_77nod")
+
+[node name="PickableObject" parent="RoomManager/Objects/Refresco" index="0" unique_id=1704459439 instance=ExtResource("16_8utx5")]
+
+[node name="drink_001" parent="RoomManager/Objects/Refresco/PickableObject" index="1" unique_id=870801675 instance=ExtResource("30_ovl6l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0086455345, -0.011017323)
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="RoomManager/Objects/Refresco/PickableObject" index="2" unique_id=465960589]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2343154, -0.011017323)
+shape = SubResource("CylinderShape3D_mdtl7")
+
+[node name="Label3D" type="Label3D" parent="RoomManager/Objects/Refresco/PickableObject" index="3" unique_id=1981606994]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.012391448, 0.6498989, -0.006426811)
+billboard = 1
+text = "Refresco"
+font_size = 25
+
+[node name="HighlightLight" type="OmniLight3D" parent="RoomManager/Objects/Refresco/PickableObject" index="4" unique_id=663179781]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02453804, 0)
+light_color = Color(0, 1, 1, 1)
+omni_range = 0.5882474
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="RoomManager/Objects/Refresco" index="1" unique_id=1980254017]
+volume_db = -40.0
+unit_size = 15.0
+
+[node name="Kétchup" type="Node3D" parent="RoomManager/Objects" index="12" unique_id=1708854090]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.297, 1.03, 2.548)
+script = ExtResource("16_mkssq")
+sound_pickup = ExtResource("17_77nod")
+
+[node name="PickableObject" parent="RoomManager/Objects/Kétchup" index="0" unique_id=1048684793 instance=ExtResource("16_8utx5")]
+
+[node name="ketchup_001" parent="RoomManager/Objects/Kétchup/PickableObject" index="1" unique_id=1166131623 instance=ExtResource("31_b6uep")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 0, 0.0053486824, -0.017672539)
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="RoomManager/Objects/Kétchup/PickableObject" index="2" unique_id=24321477]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.20958757, -0.017672539)
+shape = SubResource("CylinderShape3D_xspgj")
+
+[node name="Label3D" type="Label3D" parent="RoomManager/Objects/Kétchup/PickableObject" index="3" unique_id=1562074198]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.012391567, 0.55411303, -0.013082027)
+billboard = 1
+text = "Kétchup"
+font_size = 25
+
+[node name="HighlightLight" type="OmniLight3D" parent="RoomManager/Objects/Kétchup/PickableObject" index="4" unique_id=886324982]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02453804, 0)
+light_color = Color(0, 1, 1, 1)
+omni_range = 0.5882474
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="RoomManager/Objects/Kétchup" index="1" unique_id=243497888]
+volume_db = -40.0
+unit_size = 15.0

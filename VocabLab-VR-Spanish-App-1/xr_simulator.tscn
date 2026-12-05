@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://cpu03ndf54h63"]
+
+[ext_resource type="Script" uid="uid://dlhr6mmq5nfui" path="res://addons/xr-simulator/XRSimulator.gd" id="1_gp7jl"]
+
+[node name="XRSimulator" type="Node" unique_id=1801891830]
+script = ExtResource("1_gp7jl")
+enabled = true

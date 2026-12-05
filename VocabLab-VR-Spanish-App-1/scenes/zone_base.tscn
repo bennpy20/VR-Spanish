@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://dnqhu0d47ltdw"]
+
+[ext_resource type="PackedScene" uid="uid://qbmx03iibuuu" path="res://addons/godot-xr-tools/staging/scene_base.tscn" id="1_bdkev"]
+[ext_resource type="PackedScene" uid="uid://btknduttnmoxf" path="res://addons/godot-xr-tools/misc/vr_common_shader_cache.tscn" id="2_tsn8l"]
+[ext_resource type="Script" uid="uid://cgivcirqvjyqt" path="res://scenes/scripts/xr_origin_3d.gd" id="2_vuhx1"]
+[ext_resource type="PackedScene" uid="uid://b4ysuy43poobf" path="res://addons/godot-xr-tools/functions/function_pickup.tscn" id="3_vuhx1"]
+[ext_resource type="PackedScene" uid="uid://bl2nuu3qhlb5k" path="res://addons/godot-xr-tools/functions/movement_direct.tscn" id="4_doaw0"]
+[ext_resource type="PackedScene" uid="uid://bdwmserhqai5h" path="res://addons/godot-xr-tools/hands/scenes/lowpoly/left_physics_hand_low.tscn" id="5_yv0hm"]
+[ext_resource type="PackedScene" uid="uid://b6bk2pj8vbj28" path="res://addons/godot-xr-tools/functions/movement_turn.tscn" id="6_0f4u5"]
+[ext_resource type="PackedScene" uid="uid://cqhw276realc" path="res://addons/godot-xr-tools/functions/function_pointer.tscn" id="7_67eko"]
+[ext_resource type="PackedScene" uid="uid://btf05hjpw6k05" path="res://addons/godot-xr-tools/hands/scenes/lowpoly/right_physics_hand_low.tscn" id="8_y7b8f"]
+[ext_resource type="PackedScene" uid="uid://diyu06cw06syv" path="res://addons/godot-xr-tools/player/player_body.tscn" id="9_s5ncw"]
+[ext_resource type="Script" uid="uid://ce5gxxsbpeoen" path="res://scenes/magnetic_aim.gd" id="9_tsn8l"]
+[ext_resource type="PackedScene" uid="uid://fiul51tsyoop" path="res://addons/godot-xr-tools/functions/function_teleport.tscn" id="10_tlprt"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_oy5cl"]
+size = Vector3(0.5, 0.5, 9.955)
+
+[node name="ZoneBase" unique_id=1729843451 instance=ExtResource("1_bdkev")]
+
+[node name="XROrigin3D" parent="." index="0"]
+script = ExtResource("2_vuhx1")
+
+[node name="VRCommonShaderCache" parent="XROrigin3D/XRCamera3D" index="0" unique_id=431532656 instance=ExtResource("2_tsn8l")]
+
+[node name="LeftPhysicsHand" parent="XROrigin3D/LeftHand" index="0" unique_id=2093824560 instance=ExtResource("5_yv0hm")]
+
+[node name="MovementDirect" parent="XROrigin3D/LeftHand" index="1" unique_id=1840298221 instance=ExtResource("4_doaw0")]
+strafe = true
+enabled = true
+
+[node name="FunctionPickup" parent="XROrigin3D/LeftHand" index="2" unique_id=1657589585 instance=ExtResource("3_vuhx1")]
+ranged_distance = 15.0
+
+[node name="FunctionPointer" parent="XROrigin3D/LeftHand" index="3" unique_id=1794957730 instance=ExtResource("7_67eko")]
+distance = 20.0
+laser_length = 1
+show_target = true
+collision_mask = 5242884
+
+[node name="FunctionTeleport" parent="XROrigin3D/LeftHand" index="4" unique_id=2018922774 instance=ExtResource("10_tlprt")]
+teleport_button_action = "primary_click"
+
+[node name="RightPhysicsHand" parent="XROrigin3D/RightHand" index="0" unique_id=45274686 instance=ExtResource("8_y7b8f")]
+
+[node name="MovementTurn" parent="XROrigin3D/RightHand" index="1" unique_id=1901843213 instance=ExtResource("6_0f4u5")]
+turn_mode = 1
+step_turn_angle = 50.0
+
+[node name="FunctionPickup" parent="XROrigin3D/RightHand" index="2" unique_id=2114075820 instance=ExtResource("3_vuhx1")]
+ranged_distance = 15.0
+
+[node name="FunctionPointer" parent="XROrigin3D/RightHand" index="3" unique_id=993613275 instance=ExtResource("7_67eko")]
+distance = 20.0
+laser_length = 1
+show_target = true
+collision_mask = 5242884
+
+[node name="MagneticAim" type="Area3D" parent="XROrigin3D/RightHand" index="4" unique_id=943381886]
+collision_mask = 1114116
+script = ExtResource("9_tsn8l")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="XROrigin3D/RightHand/MagneticAim" index="0" unique_id=1491317842]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4.9762897)
+shape = SubResource("BoxShape3D_oy5cl")
+
+[node name="PlayerBody" parent="XROrigin3D" index="3" unique_id=167876367 instance=ExtResource("9_s5ncw")]
