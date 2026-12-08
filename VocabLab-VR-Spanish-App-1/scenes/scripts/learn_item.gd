@@ -15,6 +15,7 @@ var respawn_time: float = 5.0
 var current_tween: Tween
 var respawn_tween: Tween
 var start_transform: Transform3D
+var start_freeze: bool = false
 
 func _ready():
 	# Initial state
@@ -24,8 +25,10 @@ func _ready():
 	# Highlight light off
 	highlight_light.visible = false
 	
-	# Store the original position
+	# Store the original position and freeze state
 	start_transform = pickable_object.global_transform
+	if "freeze" in pickable_object:
+		start_freeze = pickable_object.freeze
 	
 	# Connect signals
 	pickable_object.connect("picked_up", _on_picked_up)
@@ -82,6 +85,7 @@ func reset_position():
 	if pickable_object is RigidBody3D:
 		pickable_object.linear_velocity = Vector3.ZERO
 		pickable_object.angular_velocity = Vector3.ZERO
+		pickable_object.freeze = start_freeze
 
 func animate_text(show_text: bool):
 	# Kill active animation to prevent glitches if dropped immediately after pickup

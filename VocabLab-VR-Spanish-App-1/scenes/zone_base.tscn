@@ -36,7 +36,8 @@ ranged_distance = 15.0
 distance = 20.0
 laser_length = 1
 show_target = true
-collision_mask = 5242884
+collision_mask = 4194304
+suppress_radius = 0.0
 
 [node name="FunctionTeleport" parent="XROrigin3D/LeftHand" index="4" unique_id=2018922774 instance=ExtResource("10_tlprt")]
 teleport_button_action = "primary_click"
@@ -48,13 +49,16 @@ turn_mode = 1
 step_turn_angle = 50.0
 
 [node name="FunctionPickup" parent="XROrigin3D/RightHand" index="2" unique_id=2114075820 instance=ExtResource("3_vuhx1")]
+grab_collision_mask = 1376260
 ranged_distance = 15.0
+ranged_collision_mask = 1048580
 
 [node name="FunctionPointer" parent="XROrigin3D/RightHand" index="3" unique_id=993613275 instance=ExtResource("7_67eko")]
 distance = 20.0
 laser_length = 1
 show_target = true
 collision_mask = 5242884
+suppress_radius = 0.0
 
 [node name="MagneticAim" type="Area3D" parent="XROrigin3D/RightHand" index="4" unique_id=943381886]
 collision_mask = 1114116

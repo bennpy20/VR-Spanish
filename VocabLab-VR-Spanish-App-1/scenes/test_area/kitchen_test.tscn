@@ -193,6 +193,13 @@ strafe = true
 [node name="FunctionTeleport" type="Node3D" parent="XROrigin3D/LeftHand" instance=ExtResource("20_tlprt")]
 teleport_button_action = "primary_click"
 
+[node name="FunctionPointer" parent="XROrigin3D/LeftHand" instance=ExtResource("8_dbunv")]
+distance = 20.0
+laser_length = 1
+show_target = true
+collision_mask = 4194304
+suppress_radius = 0.0
+
 [node name="RightHand" type="XRController3D" parent="XROrigin3D" unique_id=970920647]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 1, -0.5)
 tracker = &"right_hand"
@@ -212,6 +219,7 @@ distance = 20.0
 laser_length = 1
 show_target = true
 collision_mask = 5242884
+suppress_radius = 0.0
 
 [node name="MagneticAim" type="Area3D" parent="XROrigin3D/RightHand" unique_id=943381886]
 collision_mask = 1114116
