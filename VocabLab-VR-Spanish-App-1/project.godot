@@ -17,7 +17,7 @@ compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 config/name="VocabLab VR (Spanish-App-1)"
 config/tags=PackedStringArray("object_finding_game", "virtual_reality")
 run/main_scene="uid://d0upy347c6awm"
-config/features=PackedStringArray("4.6", "GL Compatibility")
+config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="uid://cqotd4d3v610j"
 
 [autoload]

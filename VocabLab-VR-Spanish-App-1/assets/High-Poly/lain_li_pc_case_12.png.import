@@ -1,0 +1,44 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://bbtnnhps84tvn"
+path.s3tc="res://.godot/imported/lain_li_pc_case_12.png-e5ab7916bba06b9e380b6cb89f77c464.s3tc.ctex"
+metadata={
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
+}
+generator_parameters={
+"md5": "36b02e14bd5174578358baf30284f606"
+}
+
+[deps]
+
+source_file="res://assets/High-Poly/lain_li_pc_case_12.png"
+dest_files=["res://.godot/imported/lain_li_pc_case_12.png-e5ab7916bba06b9e380b6cb89f77c464.s3tc.ctex"]
+
+[params]
+
+compress/mode=2
+compress/high_quality=false
+compress/lossy_quality=0.7
+compress/uastc_level=0
+compress/rdo_quality_loss=0.0
+compress/hdr_compression=1
+compress/normal_map=0
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=8
+roughness/src_normal="res://assets/High-Poly/lain_li_pc_case_14.png"
+process/channel_remap/red=0
+process/channel_remap/green=1
+process/channel_remap/blue=2
+process/channel_remap/alpha=3
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=0
+detect_3d/compress_to=0

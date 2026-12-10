@@ -1,0 +1,1135 @@
+{
+  "accessors": [
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 1919,
+      "max": [
+        3.3336920738220215,
+        1.6350772380828857,
+        -0.041696369647979736
+      ],
+      "min": [
+        -3.316307544708252,
+        -2.324921131134033,
+        -1.1953232288360596
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 23028,
+      "componentType": 5126,
+      "count": 1919,
+      "max": [
+        1.0,
+        1.0,
+        3.2837506296345964e-05
+      ],
+      "min": [
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 1919,
+      "max": [
+        0.9999972581863403,
+        0.9999973773956299,
+        1.0,
+        1.0
+      ],
+      "min": [
+        -0.9079802632331848,
+        -0.9999992251396179,
+        -0.9999998211860657,
+        1.0
+      ],
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 1919,
+      "max": [
+        0.9991137385368347,
+        0.9940636157989502
+      ],
+      "min": [
+        0.07289830595254898,
+        0.005180815234780312
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 15352,
+      "componentType": 5126,
+      "count": 1919,
+      "max": [
+        0.0,
+        0.0
+      ],
+      "min": [
+        0.0,
+        0.0
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 0,
+      "componentType": 5125,
+      "count": 5994,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 46056,
+      "componentType": 5126,
+      "count": 12646,
+      "max": [
+        3.43369197845459,
+        1.735077142715454,
+        4.046884059906006
+      ],
+      "min": [
+        -3.889543056488037,
+        -2.4249212741851807,
+        -1.1956208944320679
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 197808,
+      "componentType": 5126,
+      "count": 12646,
+      "max": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "min": [
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 30704,
+      "componentType": 5126,
+      "count": 12646,
+      "max": [
+        0.9998859167098999,
+        0.9945082068443298
+      ],
+      "min": [
+        0.001257559284567833,
+        0.01786733977496624
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 131872,
+      "componentType": 5126,
+      "count": 12646,
+      "max": [
+        0.0,
+        0.0
+      ],
+      "min": [
+        0.0,
+        0.0
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 23976,
+      "componentType": 5125,
+      "count": 48993,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 349560,
+      "componentType": 5126,
+      "count": 2429,
+      "max": [
+        1.0586910247802734,
+        0.7150771617889404,
+        -0.5768477916717529
+      ],
+      "min": [
+        -3.0288004875183105,
+        -0.6449227333068848,
+        -0.6278477907180786
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 378708,
+      "componentType": 5126,
+      "count": 2429,
+      "max": [
+        1.0,
+        1.0,
+        0.0017961411504074931
+      ],
+      "min": [
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 233040,
+      "componentType": 5126,
+      "count": 2429,
+      "max": [
+        0.9223684668540955,
+        0.9233931303024292
+      ],
+      "min": [
+        0.07120541483163834,
+        0.3758580684661865
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 252472,
+      "componentType": 5126,
+      "count": 2429,
+      "max": [
+        0.0,
+        0.0
+      ],
+      "min": [
+        0.0,
+        0.0
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 219948,
+      "componentType": 5125,
+      "count": 6456,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 407856,
+      "componentType": 5126,
+      "count": 1369,
+      "max": [
+        0.5171794891357422,
+        0.9118943214416504,
+        -0.5868477821350098
+      ],
+      "min": [
+        -3.0288004875183105,
+        -0.8380728960037231,
+        -0.6278477907180786
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 424284,
+      "componentType": 5126,
+      "count": 1369,
+      "max": [
+        0.9864534139633179,
+        1.0,
+        0.002909620525315404
+      ],
+      "min": [
+        -0.9996166229248047,
+        -0.9872711300849915,
+        -1.0
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 271904,
+      "componentType": 5126,
+      "count": 1369,
+      "max": [
+        0.9237498641014099,
+        0.9338667392730713
+      ],
+      "min": [
+        0.042280714958906174,
+        0.44495365023612976
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 282856,
+      "componentType": 5126,
+      "count": 1369,
+      "max": [
+        0.0,
+        0.0
+      ],
+      "min": [
+        0.0,
+        0.0
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 245772,
+      "componentType": 5125,
+      "count": 3867,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 440712,
+      "componentType": 5126,
+      "count": 64,
+      "max": [
+        3.271028995513916,
+        -1.56492280960083,
+        0.8782374858856201
+      ],
+      "min": [
+        -3.2552263736724854,
+        -1.6249213218688965,
+        -1.0803427696228027
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 441480,
+      "componentType": 5126,
+      "count": 64,
+      "max": [
+        1.0,
+        1.0,
+        0.9841254949569702
+      ],
+      "min": [
+        -0.17749519646167755,
+        -1.0,
+        -3.3357791835442185e-05
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 293808,
+      "componentType": 5126,
+      "count": 64,
+      "max": [
+        0.9709724187850952,
+        0.971624493598938
+      ],
+      "min": [
+        0.2205420881509781,
+        0.00860719196498394
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 294320,
+      "componentType": 5126,
+      "count": 64,
+      "max": [
+        0.0,
+        0.0
+      ],
+      "min": [
+        0.0,
+        0.0
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 261240,
+      "componentType": 5125,
+      "count": 162,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 442248,
+      "componentType": 5126,
+      "count": 32,
+      "max": [
+        0.30869102478027344,
+        0.33507728576660156,
+        -0.5768477916717529
+      ],
+      "min": [
+        -0.2913088798522949,
+        -0.2649226188659668,
+        -0.5768477916717529
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 442632,
+      "componentType": 5126,
+      "count": 32,
+      "max": [
+        -2.5693344340993463e-08,
+        0.0,
+        -1.0
+      ],
+      "min": [
+        -2.5693344340993463e-08,
+        0.0,
+        -1.0
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 294832,
+      "componentType": 5126,
+      "count": 32,
+      "max": [
+        0.13803915679454803,
+        0.8378801941871643
+      ],
+      "min": [
+        0.10059107095003128,
+        0.8005058765411377
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 295088,
+      "componentType": 5126,
+      "count": 32,
+      "max": [
+        0.0,
+        0.0
+      ],
+      "min": [
+        0.0,
+        0.0
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 261888,
+      "componentType": 5125,
+      "count": 90,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 443016,
+      "componentType": 5126,
+      "count": 335,
+      "max": [
+        1.723595142364502,
+        0.7150750160217285,
+        -0.6268473863601685
+      ],
+      "min": [
+        1.4959278106689453,
+        -0.6499630212783813,
+        -0.6368473768234253
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 447036,
+      "componentType": 5126,
+      "count": 335,
+      "max": [
+        0.9998809695243835,
+        0.9998745322227478,
+        1.0
+      ],
+      "min": [
+        -0.9999985098838806,
+        -0.998266339302063,
+        -1.0
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 295344,
+      "componentType": 5126,
+      "count": 335,
+      "max": [
+        0.9536297917366028,
+        0.9511324167251587
+      ],
+      "min": [
+        0.07046712189912796,
+        0.6343498229980469
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 298024,
+      "componentType": 5126,
+      "count": 335,
+      "max": [
+        0.0,
+        0.0
+      ],
+      "min": [
+        0.0,
+        0.0
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 262248,
+      "componentType": 5125,
+      "count": 1128,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 451056,
+      "componentType": 5126,
+      "count": 678,
+      "max": [
+        0.11148808896541595,
+        0.13888311386108398,
+        -0.42857539653778076
+      ],
+      "min": [
+        -0.09499330073595047,
+        -0.0675358846783638,
+        -0.5188237428665161
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 459192,
+      "componentType": 5126,
+      "count": 678,
+      "max": [
+        0.9988662004470825,
+        0.9985648393630981,
+        0.9990422129631042
+      ],
+      "min": [
+        -0.9988663196563721,
+        -0.9985647797584534,
+        -0.9990422129631042
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 300704,
+      "componentType": 5126,
+      "count": 678,
+      "max": [
+        0.6579626798629761,
+        0.9334859251976013
+      ],
+      "min": [
+        0.16656847298145294,
+        0.6239063143730164
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 306128,
+      "componentType": 5126,
+      "count": 678,
+      "max": [
+        1.000000238418579,
+        1.0
+      ],
+      "min": [
+        0.0,
+        0.0
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 266760,
+      "componentType": 5125,
+      "count": 2880,
+      "type": "SCALAR"
+    }
+  ],
+  "asset": {
+    "extras": {
+      "author": "Hooger Mechatronics (https://sketchfab.com/keivanh2001)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/logitech-webcam-c525-2ab18cb4ec8f4a1f8dec637602362054",
+      "title": "Logitech webcam C525"
+    },
+    "generator": "Sketchfab-12.67.0",
+    "version": "2.0"
+  },
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 278280,
+      "name": "floatBufferViews",
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 311552,
+      "byteOffset": 278280,
+      "byteStride": 8,
+      "name": "floatBufferViews",
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 467328,
+      "byteOffset": 589832,
+      "byteStride": 12,
+      "name": "floatBufferViews",
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 30704,
+      "byteOffset": 1057160,
+      "byteStride": 16,
+      "name": "floatBufferViews",
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 1087864,
+      "uri": "scene.bin"
+    }
+  ],
+  "extensionsUsed": [
+    "KHR_materials_clearcoat",
+    "KHR_materials_transmission"
+  ],
+  "images": [
+    {
+      "uri": "textures/logitechC525-bodyFront_baseColor.png"
+    },
+    {
+      "uri": "textures/logitechC525-bodyFront_metallicRoughness.png"
+    },
+    {
+      "uri": "textures/logitechC525-bodyFront_normal.png"
+    },
+    {
+      "uri": "textures/logitechC525-body_baseColor.png"
+    },
+    {
+      "uri": "textures/logitechC525-body_metallicRoughness.png"
+    },
+    {
+      "uri": "textures/logitechC525-glossyFront_baseColor.png"
+    },
+    {
+      "uri": "textures/logitechC525-glossyFront_metallicRoughness.png"
+    },
+    {
+      "uri": "textures/logitechC525-texts_metallicRoughness.png"
+    },
+    {
+      "uri": "textures/logitechC525-bodyInner_baseColor.png"
+    },
+    {
+      "uri": "textures/logitechC525-bodyInner_metallicRoughness.png"
+    }
+  ],
+  "materials": [
+    {
+      "doubleSided": true,
+      "name": "logitechC525-bodyFront",
+      "normalTexture": {
+        "index": 2
+      },
+      "occlusionTexture": {
+        "index": 1
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicFactor": 0.0,
+        "metallicRoughnessTexture": {
+          "index": 1
+        }
+      }
+    },
+    {
+      "doubleSided": true,
+      "extensions": {
+        "KHR_materials_clearcoat": {
+          "clearcoatFactor": 0.40415396341463417,
+          "clearcoatRoughnessFactor": 0.04
+        }
+      },
+      "name": "logitechC525-body",
+      "occlusionTexture": {
+        "index": 4
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 3
+        },
+        "metallicFactor": 0.0,
+        "metallicRoughnessTexture": {
+          "index": 4
+        }
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "logitechC525-glossyFront",
+      "occlusionTexture": {
+        "index": 6
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 5
+        },
+        "metallicFactor": 0.0,
+        "metallicRoughnessTexture": {
+          "index": 6
+        },
+        "roughnessFactor": 0.19073932926829268
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "logitechC525-texts",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.32582511289594496,
+          0.32582511289594496,
+          0.32582511289594496,
+          1.0
+        ],
+        "metallicFactor": 0.0,
+        "metallicRoughnessTexture": {
+          "index": 7
+        }
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "logitechC525-bodyInner",
+      "occlusionTexture": {
+        "index": 9
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 8
+        },
+        "metallicFactor": 0.0,
+        "metallicRoughnessTexture": {
+          "index": 9
+        }
+      }
+    },
+    {
+      "alphaMode": "BLEND",
+      "doubleSided": true,
+      "extensions": {
+        "KHR_materials_clearcoat": {
+          "clearcoatFactor": 0.9712271341463414,
+          "clearcoatRoughnessFactor": 0.013910060975609756
+        },
+        "KHR_materials_transmission": {
+          "transmissionFactor": 1.0
+        }
+      },
+      "name": "logitechC525-glass",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.8,
+          0.8,
+          0.8,
+          0.25
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.8040408205773457
+      }
+    },
+    {
+      "doubleSided": true,
+      "emissiveFactor": [
+        1.0,
+        0.11387884222721911,
+        0.0
+      ],
+      "name": "logitechC525-led",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.8,
+          0.110105,
+          0.0,
+          1.0
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.9443605698700134
+      }
+    },
+    {
+      "doubleSided": true,
+      "extensions": {
+        "KHR_materials_clearcoat": {
+          "clearcoatFactor": 1.0,
+          "clearcoatRoughnessFactor": 0.0
+        }
+      },
+      "name": "logitechC525-lens",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.0
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "logitechC525_logitechC525-bodyFront_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 1,
+            "POSITION": 0,
+            "TANGENT": 2,
+            "TEXCOORD_0": 3,
+            "TEXCOORD_1": 4
+          },
+          "indices": 5,
+          "material": 0,
+          "mode": 4
+        }
+      ]
+    },
+    {
+      "name": "logitechC525_logitechC525-body_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 7,
+            "POSITION": 6,
+            "TEXCOORD_0": 8,
+            "TEXCOORD_1": 9
+          },
+          "indices": 10,
+          "material": 1,
+          "mode": 4
+        }
+      ]
+    },
+    {
+      "name": "logitechC525_logitechC525-glossyFront_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 12,
+            "POSITION": 11,
+            "TEXCOORD_0": 13,
+            "TEXCOORD_1": 14
+          },
+          "indices": 15,
+          "material": 2,
+          "mode": 4
+        }
+      ]
+    },
+    {
+      "name": "logitechC525_logitechC525-texts_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 17,
+            "POSITION": 16,
+            "TEXCOORD_0": 18,
+            "TEXCOORD_1": 19
+          },
+          "indices": 20,
+          "material": 3,
+          "mode": 4
+        }
+      ]
+    },
+    {
+      "name": "logitechC525_logitechC525-bodyInner_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 22,
+            "POSITION": 21,
+            "TEXCOORD_0": 23,
+            "TEXCOORD_1": 24
+          },
+          "indices": 25,
+          "material": 4,
+          "mode": 4
+        }
+      ]
+    },
+    {
+      "name": "logitechC525_logitechC525-glass_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 27,
+            "POSITION": 26,
+            "TEXCOORD_0": 28,
+            "TEXCOORD_1": 29
+          },
+          "indices": 30,
+          "material": 5,
+          "mode": 4
+        }
+      ]
+    },
+    {
+      "name": "logitechC525_logitechC525-led_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 32,
+            "POSITION": 31,
+            "TEXCOORD_0": 33,
+            "TEXCOORD_1": 34
+          },
+          "indices": 35,
+          "material": 6,
+          "mode": 4
+        }
+      ]
+    },
+    {
+      "name": "logitechC525_logitechC525-lens_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 37,
+            "POSITION": 36,
+            "TEXCOORD_0": 38,
+            "TEXCOORD_1": 39
+          },
+          "indices": 40,
+          "material": 7,
+          "mode": 4
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "children": [
+        1
+      ],
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.220446049250313e-16,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        2.220446049250313e-16,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "Sketchfab_model"
+    },
+    {
+      "children": [
+        2
+      ],
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "671ada0c734848cfb9f181bf917ae313.fbx"
+    },
+    {
+      "children": [
+        3
+      ],
+      "name": "RootNode"
+    },
+    {
+      "children": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "matrix": [
+        0.5017130036548452,
+        -0.039666251443377605,
+        -0.8641241411109738,
+        0.0,
+        -0.011241566527722027,
+        0.9985648863888626,
+        -0.052364427541929465,
+        0.0,
+        0.8649609191211356,
+        0.03598601466750184,
+        0.5005469583501971,
+        0.0,
+        23.880416870117188,
+        67.62442779541016,
+        -5.062882423400879,
+        1.0
+      ],
+      "name": "logitechC525"
+    },
+    {
+      "mesh": 0,
+      "name": "logitechC525_logitechC525-bodyFront_0"
+    },
+    {
+      "mesh": 1,
+      "name": "logitechC525_logitechC525-body_0"
+    },
+    {
+      "mesh": 2,
+      "name": "logitechC525_logitechC525-glossyFront_0"
+    },
+    {
+      "mesh": 3,
+      "name": "logitechC525_logitechC525-texts_0"
+    },
+    {
+      "mesh": 4,
+      "name": "logitechC525_logitechC525-bodyInner_0"
+    },
+    {
+      "mesh": 5,
+      "name": "logitechC525_logitechC525-glass_0"
+    },
+    {
+      "mesh": 6,
+      "name": "logitechC525_logitechC525-led_0"
+    },
+    {
+      "mesh": 7,
+      "name": "logitechC525_logitechC525-lens_0"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Sketchfab_Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    },
+    {
+      "sampler": 0,
+      "source": 2
+    },
+    {
+      "sampler": 0,
+      "source": 3
+    },
+    {
+      "sampler": 0,
+      "source": 4
+    },
+    {
+      "sampler": 0,
+      "source": 5
+    },
+    {
+      "sampler": 0,
+      "source": 6
+    },
+    {
+      "sampler": 0,
+      "source": 7
+    },
+    {
+      "sampler": 0,
+      "source": 8
+    },
+    {
+      "sampler": 0,
+      "source": 9
+    }
+  ]
+}

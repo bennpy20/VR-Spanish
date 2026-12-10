@@ -1,0 +1,11 @@
+Model Information:
+* title:	Logitech webcam C525
+* source:	https://sketchfab.com/3d-models/logitech-webcam-c525-2ab18cb4ec8f4a1f8dec637602362054
+* author:	Hooger Mechatronics (https://sketchfab.com/keivanh2001)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Logitech webcam C525" (https://sketchfab.com/3d-models/logitech-webcam-c525-2ab18cb4ec8f4a1f8dec637602362054) by Hooger Mechatronics (https://sketchfab.com/keivanh2001) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
