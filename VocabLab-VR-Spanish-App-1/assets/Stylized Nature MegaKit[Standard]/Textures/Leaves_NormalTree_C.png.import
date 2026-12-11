@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b04vb3vn82h0q"
-path.s3tc="res://.godot/imported/Leaves_NormalTree_C.png-e66ccf204e36d4b8d63792f426b039ed.s3tc.ctex"
+uid="uid://cws3tm7kbdcpo"
+path.s3tc="res://.godot/imported/Leaves_NormalTree_C.png-d0eed63c3d43f10d1e65c270ce57b077.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://assets/Stylized Nature MegaKit[Standard]/Textures/Leaves_NormalTree_C.png"
-dest_files=["res://.godot/imported/Leaves_NormalTree_C.png-e66ccf204e36d4b8d63792f426b039ed.s3tc.ctex"]
+source_file="res://assets/Stylized Nature MegaKit[Standard]/textures/Leaves_NormalTree_C.png"
+dest_files=["res://.godot/imported/Leaves_NormalTree_C.png-d0eed63c3d43f10d1e65c270ce57b077.s3tc.ctex"]
 
 [params]
 
