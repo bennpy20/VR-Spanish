@@ -84,7 +84,7 @@ func _get_closest_target_to_aim() -> Node3D:
 		var dot = aim_dir.dot(dir_to_target)
 
 		# Prioritize small/medium objects (Layer 3) over large furniture (Layer 21 only)
-		var is_layer3 := target is CollisionObject3D and target.get_collision_layer_value(3)
+		var is_layer3: bool = target is CollisionObject3D and target.get_collision_layer_value(3)
 		if is_layer3:
 			if dot > best_priority_dot:
 				best_priority_dot = dot
