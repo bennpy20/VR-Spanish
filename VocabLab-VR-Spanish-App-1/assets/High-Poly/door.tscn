@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://d4fve5qprb0uk"]
+
+[ext_resource type="PackedScene" uid="uid://b7pr21tkeyl5y" path="res://assets/High-Poly/door-pack-free.glb" id="1_3c8a6"]
+
+[node name="Sketchfab_Scene" unique_id=669449854 instance=ExtResource("1_3c8a6")]
+
+[node name="Door-02" parent="Sketchfab_model/a14ba95d4e724349a9b1cab22f347346_fbx/RootNode" parent_id_path=PackedInt32Array(291535784) index="0" unique_id=313674012]
+visible = false
+
+[node name="DoorFrame-02" parent="Sketchfab_model/a14ba95d4e724349a9b1cab22f347346_fbx/RootNode" parent_id_path=PackedInt32Array(291535784) index="3" unique_id=1772458966]
+visible = false
+
+[node name="DoorFrame-02_DoorFrame-02_0" parent="Sketchfab_model/a14ba95d4e724349a9b1cab22f347346_fbx/RootNode/DoorFrame-02" index="0" unique_id=1358880401]
+visible = false

@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://dpkgpbi2pbj34"]
+
+[ext_resource type="PackedScene" uid="uid://5257gfee108k" path="res://assets/High-Poly/office-storage-filing-cabinet/source/office_storage_filing_cabinet.glb" id="1_nijow"]
+
+[node name="Sketchfab_Scene" unique_id=1810024644 instance=ExtResource("1_nijow")]
+
+[node name="Office_Storage_Filing-Cabinet_02_1" parent="Sketchfab_model/root/GLTF_SceneRootNode" parent_id_path=PackedInt32Array(2045247707) index="1" unique_id=1250661188]
+visible = false

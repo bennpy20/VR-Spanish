@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://c2knid1js1iyr"]
+
+[ext_resource type="PackedScene" uid="uid://b3o0immnymoqx" path="res://assets/High-Poly/modern_curved_desk_lamp.glb" id="1_ngv3m"]
+
+[node name="Lamp" unique_id=1385363363 instance=ExtResource("1_ngv3m")]
+
+[node name="Boolean_3" parent="Sketchfab_model/modern_curved_desk_lamp_fbx/RootNode" parent_id_path=PackedInt32Array(473667309) index="1" unique_id=302759113]
+visible = false
+
+[node name="Cylinder_3" parent="Sketchfab_model/modern_curved_desk_lamp_fbx/RootNode" parent_id_path=PackedInt32Array(473667309) index="2" unique_id=779086104]
+visible = false
+
+[node name="Cylinder_2" parent="Sketchfab_model/modern_curved_desk_lamp_fbx/RootNode" parent_id_path=PackedInt32Array(473667309) index="3" unique_id=2064412755]
+visible = false
+
+[node name="Sweep" parent="Sketchfab_model/modern_curved_desk_lamp_fbx/RootNode" parent_id_path=PackedInt32Array(473667309) index="4" unique_id=169383374]
+visible = false
+
+[node name="Cube_3" parent="Sketchfab_model/modern_curved_desk_lamp_fbx/RootNode" parent_id_path=PackedInt32Array(473667309) index="5" unique_id=714619292]
+visible = false
+
+[node name="Cube_4" parent="Sketchfab_model/modern_curved_desk_lamp_fbx/RootNode" parent_id_path=PackedInt32Array(473667309) index="6" unique_id=1832530659]
+visible = false
+
+[node name="Cube_2" parent="Sketchfab_model/modern_curved_desk_lamp_fbx/RootNode" parent_id_path=PackedInt32Array(473667309) index="7" unique_id=1033393246]
+visible = false
+
+[node name="Cube" parent="Sketchfab_model/modern_curved_desk_lamp_fbx/RootNode" parent_id_path=PackedInt32Array(473667309) index="8" unique_id=1076704016]
+visible = false
+
+[node name="Cloner" parent="Sketchfab_model/modern_curved_desk_lamp_fbx/RootNode" parent_id_path=PackedInt32Array(473667309) index="9" unique_id=1690470719]
+visible = false
+
+[node name="Subdivision_Surface_2" parent="Sketchfab_model/modern_curved_desk_lamp_fbx/RootNode" parent_id_path=PackedInt32Array(473667309) index="10" unique_id=1951035140]
+visible = false

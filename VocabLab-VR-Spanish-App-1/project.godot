@@ -17,13 +17,13 @@ compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 config/name="VocabLab VR (Spanish-App-1)"
 config/tags=PackedStringArray("object_finding_game", "virtual_reality")
 run/main_scene="uid://d0upy347c6awm"
-config/features=PackedStringArray("4.6", "GL Compatibility")
+config/features=PackedStringArray("4.8", "GL Compatibility")
 config/icon="uid://cqotd4d3v610j"
 
 [autoload]
 
-XRToolsUserSettings="*uid://d0p6q2nhwi5e1"
-XRToolsRumbleManager="*uid://dklgvbkg3m0j0"
+XRToolsUserSettings="*res://addons/godot-xr-tools/user_settings/user_settings.gd"
+XRToolsRumbleManager="*res://addons/godot-xr-tools/rumble/rumble_manager.gd"
 Bgm="*res://scenes/bgm.tscn"
 SessionData="*uid://bx1w76cu0ottf"
 XRSimulator="*res://addons/xr-simulator/XRSimulator.tscn"
@@ -40,23 +40,49 @@ analytics=""
 
 left_trigger={
 "deadzone": 0.2,
-"events": [Object(InputEventJoypadMotion,"resource_local_to_scene":false,"resource_name":"","device":-1,"axis":4,"axis_value":1.0,"script":null)
-]
+"events": [Object(InputEventJoypadMotion,
+"resource_local_to_scene": false,
+"resource_name": "",
+"device": -1,
+"axis": 4,
+"axis_value": 1.0,
+"script": null
+)]
 }
 left_grip={
 "deadzone": 0.2,
-"events": [Object(InputEventJoypadButton,"resource_local_to_scene":false,"resource_name":"","device":-1,"button_index":9,"pressure":0.0,"pressed":false,"script":null)
-]
+"events": [Object(InputEventJoypadButton,
+"resource_local_to_scene": false,
+"resource_name": "",
+"device": -1,
+"button_index": 9,
+"pressure": 0.0,
+"pressed": false,
+"script": null
+)]
 }
 right_trigger={
 "deadzone": 0.2,
-"events": [Object(InputEventJoypadMotion,"resource_local_to_scene":false,"resource_name":"","device":-1,"axis":5,"axis_value":1.0,"script":null)
-]
+"events": [Object(InputEventJoypadMotion,
+"resource_local_to_scene": false,
+"resource_name": "",
+"device": -1,
+"axis": 5,
+"axis_value": 1.0,
+"script": null
+)]
 }
 right_grip={
 "deadzone": 0.2,
-"events": [Object(InputEventJoypadButton,"resource_local_to_scene":false,"resource_name":"","device":-1,"button_index":10,"pressure":0.0,"pressed":false,"script":null)
-]
+"events": [Object(InputEventJoypadButton,
+"resource_local_to_scene": false,
+"resource_name": "",
+"device": -1,
+"button_index": 10,
+"pressure": 0.0,
+"pressed": false,
+"script": null
+)]
 }
 
 [layer_names]

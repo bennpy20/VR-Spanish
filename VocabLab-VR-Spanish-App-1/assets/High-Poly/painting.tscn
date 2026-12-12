@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://7ooof0o0cj7x"]
+
+[ext_resource type="PackedScene" uid="uid://cn14aua5ei78d" path="res://assets/High-Poly/oil_painting_of_peaches.glb" id="1_rvt2r"]
+
+[node name="Sketchfab_Scene" unique_id=930089685 instance=ExtResource("1_rvt2r")]
+transform = Transform3D(0.001, 0, 0, 0, 0.001, 0, 0, 0, 0.001, 0, 0, 0)
+
+[node name="Sketchfab_model" parent="." index="0" unique_id=1078620509]
+transform = Transform3D(0.99137896, 0.03496499, 0.12627408, -0.12377975, 0.5659711, 0.8150799, -0.042968217, -0.8236833, 0.5654198, 0, 0, 0)
