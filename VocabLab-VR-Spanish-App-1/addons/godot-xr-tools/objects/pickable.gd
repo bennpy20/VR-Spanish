@@ -324,6 +324,7 @@ func pick_up(by: Node3D) -> void:
 	# Report picked up and grabbed
 	picked_up.emit(self)
 	grabbed.emit(self, by)
+	print("amaanoaca")
 
 
 # Called when this object is dropped

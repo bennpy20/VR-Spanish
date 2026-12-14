@@ -4,6 +4,7 @@ extends Node3D
 @onready var text = $PickableObject/Label3D
 @onready var highlight_light: OmniLight3D = $PickableObject/HighlightLight
 @onready var sound_player = $AudioStreamPlayer3D
+@onready var mesh = $PickableObject/Mesh
 
 @export var sound_pickup: AudioStream
 
@@ -17,7 +18,13 @@ var respawn_tween: Tween
 var start_transform: Transform3D
 var start_freeze: bool = false
 
+var start_scale: Vector3
+var scale_tween: Tween
+
+var miniature_scale = Vector3(0.3, 0.3, 0.3)
+
 func _ready():
+	start_scale = mesh.scale
 	# Initial state
 	text.visible = false
 	text.modulate.a = 0.0
@@ -38,11 +45,13 @@ func _ready():
 		pickable_object.connect("highlight_updated", _on_highlight_updated)
 
 func _on_picked_up(_pickable):
+	print(pickable_object.scale)
 	# If picked up, cancel any pending respawn
 	if respawn_tween:
 		respawn_tween.kill()
 	# Fade in
 	animate_text(true)
+	shrink_item(true)
 	play_sfx(sound_pickup)
 
 func _on_dropped(_pickable):
@@ -77,6 +86,7 @@ func start_respawn_timer():
 func reset_position():
 	if pickable_object.is_picked_up():
 		pickable_object.drop()
+	shrink_item(false)
 		
 	# Teleport back to start
 	pickable_object.global_transform = start_transform
@@ -103,3 +113,20 @@ func animate_text(show_text: bool):
 		current_tween.tween_property(text, "modulate:a", 0.0, fade_duration)
 		# Turn off visibility only after the fade finishes
 		current_tween.tween_callback(func(): text.visible = false)
+
+func shrink_item(shrink: bool):
+	if not is_instance_valid(mesh):
+		return
+
+	if scale_tween and scale_tween.is_running():
+		scale_tween.kill()
+
+	var target = start_scale * miniature_scale if shrink else start_scale
+
+	scale_tween = create_tween()
+	scale_tween.tween_property(
+		mesh,
+		"scale",
+		target,
+		0.0
+	)
